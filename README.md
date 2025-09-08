@@ -1,3 +1,9 @@
+> [!WARNING]  
+> This project has been migrated to a new **monorepo** and is no longer maintained here.  
+> Please visit the new repository: [openstad/openstad-headless](https://github.com/openstad/openstad-headless)
+> 
+> More information: [openstad.org](https://openstad.org/)
+
 # React Admin implementation voor Openstad Api  
 This is an react admin implementation for managing the Openstad REST Api.
 
